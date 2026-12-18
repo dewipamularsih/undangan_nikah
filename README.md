@@ -1,7 +1,8 @@
 # Undangan Pernikahan Digital
 
 Aplikasi undangan pernikahan berbasis website yang dirancang untuk menyampaikan informasi acara pernikahan secara digital. Website ini menyediakan tampilan undangan yang interaktif dan responsif sehingga dapat diakses dengan mudah melalui berbagai perangkat.
-
+## Preview undangan
+![image alt](https://github.com/dewipamularsih/undangan_nikah/blob/286202e6f7dfa6c209b0d1926425394ae26b885d/undangan.png)
 ## Fitur Utama
 
 - **Informasi Mempelai:** Menampilkan profil kedua mempelai.
