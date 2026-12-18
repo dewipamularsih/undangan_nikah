@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Undangan Pernikahan Habibah &amp; Gufron</title>
+<link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Lora:wght@400;500&family=Amiri&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5b1226;--wine2:#3a0b14;--cream:#fbeee3;--lace:#a8a39d;--ink:#2a2224;--bg:#050605}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:var(--bg);overflow:hidden;font-family:'Lora',Georgia,serif}
+body{display:flex;justify-content:center;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+#app{position:relative;height:100%;aspect-ratio:9/16;max-width:100%;container-type:size;font-size:3.6cqw;overflow:hidden;
+ background:
+  radial-gradient(ellipse at 50% 30%,rgba(120,125,40,.18),transparent 60%),
+  repeating-linear-gradient(95deg,#0d1008 0 6cqw,#2b3216 9cqw,#101408 12cqw,#1d230e 15cqw,#080a05 19cqw);}
+#app:before{content:"";position:absolute;inset:0;background:linear-gradient(#000 0,transparent 12%,transparent 62%,#0b0805 76%,#050403);z-index:0}
+.floor{position:absolute;left:0;right:0;bottom:0;height:34%;z-index:0;pointer-events:none}
+.cloth{position:absolute;left:-4%;bottom:26%;width:46%;height:20%;background:linear-gradient(#cfa9a0,#7e5d5a);border-radius:2cqw 2cqw 0 0;opacity:.75}
+.rose{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3b9c6,#c4687f 55%,#7d3346)}
+.leaf{position:absolute;width:9cqw;height:5cqw;border-radius:100% 0;background:linear-gradient(135deg,#4f7a2a,#1d3a12)}
+#sc{position:absolute;inset:0;z-index:2;overflow:hidden;perspective:260cqw;scroll-behavior:smooth;scrollbar-width:none}
+#sc::-webkit-scrollbar{display:none}
+#sc.free{overflow-y:auto;overflow-x:hidden;scroll-snap-type:y proximity}
+.sc{scroll-snap-align:start}
+.sc{position:relative;width:100%;min-height:100cqh;padding:15cqw 0 17cqw;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transform:translateY(14cqw) rotateX(-28deg) scale(.9);transform-origin:50% 50%;rotate:x calc(var(--o,0)*26deg);translate:0 0 calc(var(--d,0)*-26cqw);transition:transform 1.1s cubic-bezier(.2,.7,.2,1),opacity .9s;transform-style:preserve-3d}
+.sc.on{opacity:1;transform:none}
+.hint2{position:absolute;bottom:3%;left:0;right:0;text-align:center;z-index:20;color:#f3e6d6;font-size:3.2cqw;letter-spacing:.3cqw;opacity:0;transition:opacity .8s;pointer-events:none;animation:pulse 2s infinite}
+.hint2.show{opacity:1}
+.script{font-family:'Mrs Saint Delafield','Mr De Haviland',cursive;color:#fff;text-align:center;line-height:1}
+.fl{position:absolute;width:19cqw;height:38cqw;transform-origin:50% 0;animation:sway 5s ease-in-out infinite;filter:drop-shadow(0 2px 3px #0008);pointer-events:none}
+@keyframes sway{50%{transform:rotate(4deg)}}
+/* amplop 3D */
+.env{position:relative;width:86cqw;height:57cqw;margin-top:-8cqw;filter:drop-shadow(0 5cqw 6cqw #000c);transform-style:preserve-3d;transform:rotateX(14deg) rotateZ(-6deg);cursor:pointer;transition:transform 1s}
+.env .back,.env .front{position:absolute;inset:0;background:linear-gradient(#6d1a31,#4a0f21);border-radius:1cqw}
+.env .front{clip-path:polygon(0 100%,0 0,50% 58%,100% 0,100% 100%);background:linear-gradient(135deg,#7a2038,#4a0f21);z-index:4}
+.env .flap{position:absolute;left:0;right:0;top:0;height:60%;background:linear-gradient(#7a2038,#561126);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transition:transform 1s .1s,z-index 0s .5s;z-index:5;backface-visibility:visible}
+.env.open .flap{transform:rotateX(180deg);z-index:1;background:#42091a}
+.env .paper{position:absolute;left:7%;right:7%;top:6%;height:92%;background:var(--cream);border-radius:50% 50% 4cqw 4cqw/30% 30% 4cqw 4cqw;z-index:2;transition:transform 1.4s .9s;display:flex;align-items:center;justify-content:center;text-align:center;border:1.2cqw double var(--lace)}
+.env.open .paper{transform:translateY(-34cqw)}
+.seal{position:absolute;left:50%;top:53%;width:12cqw;height:12cqw;margin:-6cqw;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#d9d1c6);z-index:6;display:grid;place-items:center;color:#a99f92;font-size:5cqw;box-shadow:0 1cqw 2cqw #0008;transition:opacity .5s}
+.env.open .seal{opacity:0}
+.seal{background:radial-gradient(circle at 35% 30%,#fff6e8,#e3d3b8 60%,#b9a47f)!important;box-shadow:0 1cqw 2.4cqw #000a,inset 0 0 0 1cqw #f6ecd9,inset 0 0 0 1.4cqw #b9a47f!important}
+.seal span{font:italic 500 3.6cqw 'Cormorant Garamond',serif;color:#7b6746}
+.env .back{background:linear-gradient(#6d1a31,#4a0f21),repeating-linear-gradient(45deg,#fff1 0 1px,transparent 1px 6px)}
+.env .back:after{content:"";position:absolute;inset:3cqw;border:1px solid #e8cf9a55;border-radius:1cqw}
+.hint{position:absolute;bottom:22%;color:#e8d8c4;font-size:3.2cqw;letter-spacing:.3cqw;animation:pulse 2s infinite;z-index:3}
+@keyframes pulse{50%{opacity:.35}}
+/* kartu renda */
+.lace{position:relative;width:76cqw;min-height:98cqw;height:auto;border-radius:50%;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--ink);padding:15cqw 12cqw;
+ box-shadow:0 0 0 2.4cqw var(--cream),0 0 0 3cqw #8d8882,0 0 0 5.6cqw #d9d4cc,0 0 0 6.2cqw #8d8882,0 3cqw 6cqw 5cqw #000a}
+.lace:before{content:"";position:absolute;inset:-5.2cqw;border-radius:50%;border:2.4cqw dotted #f6f1ea;opacity:.9;pointer-events:none}
+.lace.ayat{width:84cqw;min-height:112cqw;padding:17cqw 13cqw}
+.lace .ar{font-family:'Amiri',serif;font-size:4.6cqw;line-height:1.9;direction:rtl}
+.lace small{font-size:3cqw;line-height:1.5;display:block;margin-top:2cqw}
+.lace .nm{font-family:'Mrs Saint Delafield',cursive;font-size:15cqw;line-height:.85;color:#1d1a1c}
+.lace .nm i{display:block;font:italic 8cqw 'Lora',serif;margin:1cqw 0}
+/* kartu marun */
+.wine{position:relative;width:80cqw;min-height:112cqw;height:auto;border-radius:26cqw/18cqw;color:#f6e7d9;text-align:center;
+ background:radial-gradient(ellipse at 50% 40%,#5a1226,#32080f 80%),repeating-linear-gradient(60deg,#0001 0 1px,transparent 1px 4px);
+ box-shadow:inset 0 0 0 1.2cqw #2a0a0c,inset 0 0 0 1.5cqw #6a2a2c66,0 3cqw 7cqw 3cqw #000c;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16cqw 9cqw;border:.5cqw solid #4a1a1a}
+.wine h4{font-family:'Mrs Saint Delafield',cursive;font-size:9.5cqw;font-weight:400;line-height:1;color:#fff}
+.wine p{font-size:3.1cqw;line-height:1.55;opacity:.92}
+.wine .big{font-family:'Cormorant Garamond',serif;font-size:11cqw;line-height:1.1}
+.wine .mid{font-family:'Cormorant Garamond',serif;font-size:8cqw}
+.bis{font-family:'Amiri',serif;font-size:5.4cqw;margin-bottom:1.5cqw}
+.row{display:flex;align-items:center;justify-content:space-between;width:100%;gap:1cqw}
+.row .t{flex:1}
+.amp{font:italic 6cqw 'Lora',serif;margin:.5cqw 0}
+.date{font-family:'Mrs Saint Delafield',cursive;font-size:12cqw;margin-bottom:3cqw}
+.bld{width:50cqw;margin:3cqw 0}
+/* foto */
+.ph{position:relative;cursor:pointer;background:#e4c9bb center/cover no-repeat;overflow:hidden;display:grid;place-items:center;color:#8a5f55;font-size:2.6cqw;text-align:center}
+.ph:not(.has):before{content:"＋ foto";position:absolute;bottom:3cqw;left:0;right:0}
+.ph:not(.has):after{content:"";position:absolute;left:28%;right:28%;top:12%;height:30%;border-radius:50%;background:#c9a698;box-shadow:0 14cqw 0 5cqw #c9a698}
+.ph.has:after,.ph.has:before{display:none}
+.pt{width:32cqw;aspect-ratio:3/4;border-radius:3cqw;border:.8cqw solid #f1e3d5;margin:3cqw auto 2cqw}
+.couple{width:58cqw;aspect-ratio:2/3;border-radius:3cqw;border:1cqw solid #f1e3d5;margin:6cqw auto 0;flex:none}
+.gal-old{}
+.btn{margin-top:3cqw;border:1px solid #f1dfb5;background:linear-gradient(#ecd7ab,#b8925a);color:#3a0b14;font-weight:500;box-shadow:0 1cqw 3cqw #0008;padding:2cqw 5cqw;border-radius:9cqw;font:inherit;cursor:pointer}
+.end1{font-size:3.4cqw;line-height:1.6;text-align:center;color:#fff;width:84cqw}
+.end2{width:100%;text-align:center;margin-top:6cqw}
+.end2 .script{font-size:12cqw}
+/* kontrol */
+.nav{position:absolute;bottom:2.5%;left:0;right:0;z-index:20;display:flex;justify-content:center;align-items:center;gap:3cqw}
+.nav button,.top button{width:9cqw;height:9cqw;border-radius:50%;border:1px solid #e8d8c455;background:#0007;color:#f3e6d6;font-size:4.2cqw;cursor:pointer}
+.dots{display:flex;gap:1.6cqw}.dots b{width:1.8cqw;height:1.8cqw;border-radius:50%;background:#fff4;transition:.4s}.dots b.on{background:#fff;width:5cqw;border-radius:2cqw}
+.top{position:absolute;top:2.5%;right:3%;z-index:20;display:flex;gap:2cqw}
+.panel{position:absolute;top:12%;right:3%;z-index:21;width:62cqw;background:#120d0ff2;color:#f3e6d6;border:1px solid #d8c3a566;border-radius:3cqw;padding:4cqw;font-size:3cqw;line-height:1.5;display:none}
+.panel.on{display:block}.panel label{display:block;margin-top:2cqw}.panel input{width:100%;margin-top:1cqw;font-size:3cqw;color:#f3e6d6}
+.credit{display:none;position:absolute;bottom:9%;width:100%;text-align:center;color:#fff9;font:3cqw 'Cormorant Garamond',serif;z-index:1}
+@media (prefers-reduced-motion:reduce){.fl{animation:none}.sc{transition-duration:.01s}}
+.lace,.wine,.card{rotate:y var(--ry,0deg);transition:rotate .35s;animation:fl3 7s ease-in-out infinite}
+@keyframes fl3{50%{transform:translateY(-1.4cqw) rotateX(-3deg)}}
+.wine.f{height:auto;min-height:112cqw;border-radius:26cqw/18cqw;padding:16cqw 8cqw}
+.wine input,.wine select,.wine textarea{width:100%;background:var(--cream);color:var(--ink);border:0;border-radius:2cqw;padding:2cqw;font:inherit;font-size:3cqw;margin-top:1.5cqw}
+.wine textarea{height:15cqw;resize:none}.wine label{display:block;width:100%;text-align:left;font-size:2.8cqw;margin-top:2cqw}
+.wine .btn{margin-top:3cqw}.wine a.btn{display:inline-block;text-decoration:none}
+.cd{display:flex;gap:1.6cqw;margin:4cqw 0;width:100%}.cd div{background:#fbeee31f;border:1px solid #d8c3a566;border-radius:2cqw;flex:1;min-width:0;padding:2cqw 0}
+.cd b{display:block;font:500 8cqw 'Cormorant Garamond',serif}.cd span{font-size:2.4cqw}
+.map{display:grid;place-items:center;width:100%;height:30cqw;margin:3cqw 0;border-radius:3cqw;border:1px solid #d8c3a566;font-size:9cqw;text-decoration:none;
+ background:linear-gradient(90deg,#fff1 1px,transparent 1px) 0 0/8cqw 8cqw,linear-gradient(#fff1 1px,transparent 1px) 0 0/8cqw 8cqw,linear-gradient(120deg,#1d2b1a,#2a3a24 55%,#3a2a2c)}
+.gift{width:100%;background:#fbeee31a;border-radius:2.5cqw;padding:2.5cqw;margin-top:2cqw;font-size:2.8cqw;text-align:left}.gift b{font-size:3.2cqw}
+.gift .btn{padding:1cqw 3cqw;margin:1cqw 0 0;font-size:2.6cqw}
+.wl{width:100%;max-height:46cqw;overscroll-behavior:contain;overflow:auto;margin-top:2cqw;text-align:left}.wi{background:#fbeee31a;border-radius:2cqw;padding:2cqw;margin-top:1.5cqw;font-size:3cqw;overflow-wrap:anywhere}
+#mus{font-size:3.6cqw}
+.wine:after{content:"";position:absolute;inset:3.2cqw;border-radius:inherit;border:1px solid #e0c48e66;pointer-events:none}
+.wine .date,.wine h4{background:linear-gradient(90deg,#fff,#f1d9a2 50%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wine{box-shadow:inset 0 0 0 1.2cqw #2a0a0c,inset 0 0 0 1.5cqw #6a2a2c66,0 3cqw 7cqw 3cqw #000c,0 0 14cqw 1cqw #8a2a4a44}
+#app:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 55%,#000a 100%)}
+.pet{position:absolute;top:-6cqw;width:3cqw;height:4.4cqw;border-radius:100% 0;background:linear-gradient(135deg,#fde3ea,#dc86a0);z-index:4;pointer-events:none;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--dx),118cqh,0) rotateX(560deg) rotateY(380deg) rotateZ(200deg)}}
+@media (prefers-reduced-motion:reduce){.pet{display:none}}
+.fl{translate:0 0 -3cqw}.hint2{font-size:3cqw}
+.env{animation:ef 5s ease-in-out infinite}@keyframes ef{50%{translate:0 -2cqw}}
+#app{background-position:0 0,calc(var(--p,0)*-34cqw) 0}
+.floor{translate:0 calc(var(--p,0)*-7cqw)}
+.sc.on .wine,.sc.on .lace{box-shadow:0 0 0 2.4cqw var(--cream),0 6cqw 12cqw 2cqw #000d}
+.sc.on .wine{box-shadow:inset 0 0 0 1.2cqw #2a0a0c,inset 0 0 0 1.5cqw #6a2a2c66,0 6cqw 12cqw 3cqw #000d,0 0 14cqw 1cqw #8a2a4a44}
+.sc.on .lace{box-shadow:0 0 0 2.4cqw var(--cream),0 0 0 3cqw #8d8882,0 0 0 5.6cqw #d9d4cc,0 0 0 6.2cqw #8d8882,0 6cqw 12cqw 6cqw #000d}
+.stage{perspective:210cqw;width:100%;height:92cqw;display:grid;place-items:center}
+.gal{position:relative;width:40cqw;height:58cqw;transform-style:preserve-3d;translate:0 0 calc(var(--R,40cqw)*-1);animation:spin 42s linear infinite}
+.gal:hover,.gal:active{animation-play-state:paused}
+@keyframes spin{to{rotate:y -360deg}}
+.gal .ph{position:absolute;inset:0;backface-visibility:hidden;border-radius:3cqw;border:1cqw solid #f1e3d5;background:#f1e3d5;box-shadow:0 3cqw 8cqw #000c,0 0 6cqw #e9cf9b33}
+.ph .im{position:absolute;inset:0;background:center/contain no-repeat}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.22) translate(var(--kx,-3%),var(--ky,-2%))}}
+.gcap{color:#f3e6d6;font-size:3cqw;margin-top:2cqw;opacity:.9;text-shadow:0 0 6px #000,0 0 3px #000;position:relative;z-index:2}
+@media (prefers-reduced-motion:reduce){.gal,.ph .im{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="fl" viewBox="0 0 60 120">
+ <path d="M30 40C26 70 34 95 29 118" stroke="#6f9440" stroke-width="2" fill="none"/>
+ <path d="M22 44C15 70 18 96 14 114M38 44C45 72 41 98 46 116" stroke="#8fae4f" stroke-width="1.6" fill="none"/>
+ <ellipse cx="14" cy="70" rx="3" ry="9" fill="#9bb85a"/><ellipse cx="46" cy="76" rx="3" ry="9" fill="#9bb85a"/><ellipse cx="29" cy="96" rx="3" ry="10" fill="#9bb85a"/>
+ <ellipse cx="12" cy="30" rx="8" ry="5" fill="#4d7a2a" transform="rotate(-30 12 30)"/>
+ <g transform="translate(30 24)"><g fill="#fffafa" stroke="#e7c5d0" stroke-width=".7">
+  <ellipse cy="-11" rx="7" ry="11"/><ellipse cy="-11" rx="7" ry="11" transform="rotate(72)"/><ellipse cy="-11" rx="7" ry="11" transform="rotate(144)"/><ellipse cy="-11" rx="7" ry="11" transform="rotate(216)"/><ellipse cy="-11" rx="7" ry="11" transform="rotate(288)"/></g>
+  <circle r="4" fill="#e7a7bb"/><circle r="1.6" fill="#b34f72"/></g>
+ <g transform="translate(40 52) scale(.6)"><g fill="#fff" stroke="#e7c5d0" stroke-width=".8"><ellipse cy="-11" rx="7" ry="11"/><ellipse cy="-11" rx="7" ry="11" transform="rotate(72)"/><ellipse cy="-11" rx="7" ry="11" transform="rotate(144)"/><ellipse cy="-11" rx="7" ry="11" transform="rotate(216)"/><ellipse cy="-11" rx="7" ry="11" transform="rotate(288)"/></g><circle r="4" fill="#e7a7bb"/></g>
+</symbol>
+<symbol id="gd" viewBox="0 0 200 90"><g fill="none" stroke="#f6e7d9" stroke-width="1.1">
+ <path d="M10 82h180M18 82V46h164v36M30 46V30h140v16M60 30V14h80v16M92 14V6h16v8"/>
+ <path d="M30 56h14v26M52 56h14v26M74 56h14v26M112 56h14v26M134 56h14v26M156 56h14v26"/><path d="M96 56h8v26h-8z"/>
+ <path d="M44 38h10M70 38h10M120 38h10M146 38h10M72 22h14M114 22h14"/></g></symbol>
+</defs></svg>
+
+<main id="app">
+ <div class="floor"><div class="cloth"></div></div>
+
+ <!-- 0 amplop -->
+ <div id="sc">
+ <section class="sc on" data-i="0">
+  <div class="env" id="env">
+   <div class="back"></div>
+   <div class="paper"><div class="nm script" style="color:#222;font-size:11cqw">Habibah<br>&amp;<br>Gufron</div></div>
+   <div class="front"></div><div class="flap"></div><div class="seal"><span>H&amp;G</span></div>
+  </div>
+  <svg class="fl" style="left:6%;top:55%"><use href="#fl"/></svg>
+  <svg class="fl" style="right:8%;top:54%;transform:rotate(8deg)"><use href="#fl"/></svg>
+  <button class="btn" id="hint" style="position:absolute;bottom:12%;z-index:6">Buka Undangan</button>
+ </section>
+ <section class="sc" data-i="1">
+  <div class="lace"><div class="nm">Habibah<i>&amp;</i>Gufron</div></div>
+  <svg class="fl" style="left:5%;top:56%"><use href="#fl"/></svg>
+  <svg class="fl" style="right:6%;top:60%;transform:rotate(-6deg)"><use href="#fl"/></svg>
+ </section>
+ <section class="sc" data-i="2">
+  <div class="lace ayat">
+   <small style="margin:0 0 3cqw">QS. Ar-Rum Ayat 21</small>
+   <div class="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ</div>
+   <small>“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berpikir.”</small>
+  </div>
+  <svg class="fl" style="right:7%;top:6%;transform:scaleY(-1)"><use href="#fl"/></svg>
+  <svg class="fl" style="left:8%;top:62%"><use href="#fl"/></svg>
+ </section>
+ <section class="sc" data-i="3">
+  <div class="wine f">
+   <div class="bis">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+   <p>Assalamu’alaikum Warahmatullahi Wabarakatuh<br>Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami.</p>
+   <div class="ph pt" data-k="bride"></div>
+   <h4>Habibah Ningsih</h4><p>Putri kedua dari Bapak Widjoyomukti &amp; Ibu Puji Wahyuni</p>
+   <div class="amp">&amp;</div>
+   <div class="ph pt" data-k="groom"></div>
+   <h4>Gufron Prameswari</h4><p>Putra pertama dari Bapak Suroyo &amp; Ibu Sri Mulyani</p>
+  </div>
+  <svg class="fl" style="right:2%;top:16%"><use href="#fl"/></svg>
+  <svg class="fl" style="left:3%;top:66%"><use href="#fl"/></svg>
+ </section>
+ <section class="sc">
+  <div class="wine f"><div class="date">Kisah Cinta</div>
+   <p style="font-size:3cqw;line-height:1.7">Kami pertama kali bertemu lewat sahabat dekat, dan dari obrolan sederhana tumbuhlah rasa nyaman yang tak pernah kami rencanakan.<br><br>Setelah bertahun-tahun saling mendukung dan belajar, Gufron memberanikan diri melamar Habibah di hadapan keluarga.<br><br>Kini, dengan restu Allah SWT dan doa orang tua, kami melangkah ke jenjang pernikahan.</p></div>
+  <svg class="fl" style="left:3%;top:8%;transform:scaleY(-1)"><use href="#fl"/></svg><svg class="fl" style="right:3%;top:64%"><use href="#fl"/></svg>
+ </section>
+ <section class="sc" data-i="4">
+  <div class="wine"><div class="date">Save the date</div><div class="big">Selasa,</div><div class="mid" style="font-size:16cqw;margin:2cqw 0">12</div><div class="big" style="font-size:9cqw">Januari 2027</div></div>
+  <svg class="fl" style="left:30%;top:2%;transform:scaleY(-1)"><use href="#fl"/></svg>
+  <svg class="fl" style="left:22%;top:72%"><use href="#fl"/></svg>
+ </section>
+ <section class="sc" data-i="5">
+  <div class="wine"><p style="font-size:3.2cqw;margin-bottom:3cqw">Selasa, 12 Januari 2027</p><p style="font-size:3.4cqw"><b style="font-size:3.8cqw">Akad Nikah</b><br>Pukul 08.00 - 10.00 WIB</p><p style="font-size:3.4cqw;margin-top:3cqw"><b style="font-size:3.8cqw">Resepsi Pernikahan</b><br>Pukul 11.00 - 14.00 WIB</p>
+   <svg class="bld" viewBox="0 0 200 90"><use href="#gd"/></svg>
+   <p style="font-size:3.6cqw"><b>Grand Sulanjana</b></p><p>Jalan Selabintana KM 3,5, Selawi,<br>Warnasari, Sukabumi, Jawa Barat</p></div>
+  <svg class="fl" style="left:4%;top:34%"><use href="#fl"/></svg>
+  <svg class="fl" style="right:3%;top:46%"><use href="#fl"/></svg>
+ </section>
+ <section class="sc">
+  <div class="wine f"><div class="date">Lokasi Acara</div><p style="font-size:3.6cqw"><b>Grand Sulanjana</b></p><p>Jalan Selabintana KM 3,5, Selawi,<br>Warnasari, Sukabumi, Jawa Barat</p>
+   <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Grand+Sulanjana+Sukabumi" title="Google Maps">📍</a>
+   <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Grand+Sulanjana+Sukabumi">Lihat Lokasi</a></div>
+  <svg class="fl" style="left:3%;top:10%;transform:scaleY(-1)"><use href="#fl"/></svg><svg class="fl" style="right:4%;top:62%"><use href="#fl"/></svg>
+ </section>
+ <section class="sc">
+  <div class="wine"><div class="date">Menghitung Hari</div>
+   <div class="cd" id="cd"><div><b>00</b><span>Hari</span></div><div><b>00</b><span>Jam</span></div><div><b>00</b><span>Menit</span></div><div><b>00</b><span>Detik</span></div></div>
+   <p id="cdm" style="font-size:3cqw"></p></div>
+  <svg class="fl" style="right:3%;top:12%;transform:scaleY(-1)"><use href="#fl"/></svg><svg class="fl" style="left:4%;top:64%"><use href="#fl"/></svg>
+ </section>
+ <section class="sc" data-i="7">
+  <div class="script" style="font-size:12cqw;margin-bottom:3cqw">Our Moments</div>
+  <div class="stage"><div class="gal" id="gal"></div></div>
+  <div class="gcap">sentuh foto untuk menjeda putaran</div>
+  <!-- <button class="btn" id="addp">＋ Tambah foto</button> -->
+ </section>
+ <section class="sc">
+  <div class="wine f"><div class="date">RSVP</div><p>Mohon konfirmasi kehadiran Anda</p>
+   <label>Nama<input id="rn" placeholder="Nama lengkap"></label>
+   <label>Kehadiran<select id="ra"><option>Hadir</option><option>Tidak hadir</option><option>Masih ragu</option></select></label>
+   <label>Jumlah tamu<select id="rj"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+   <button class="btn" id="rs">Kirim Konfirmasi</button><p id="rm" style="margin-top:2cqw"></p></div>
+  <svg class="fl" style="left:2%;top:7%;transform:scaleY(-1)"><use href="#fl"/></svg>
+ </section>
+ <section class="sc">
+  <div class="wine f"><div class="date">Wedding Gift</div><p>Doa restu Anda sudah menjadi hadiah terindah. Bila ingin berbagi tanda kasih:</p>
+   <div class="gift"><b>Bank BCA</b><br>1234 5678 90 a.n. Habibah Ningsih<br><button class="btn" data-cp="1234567890">Salin nomor</button></div>
+   <div class="gift"><b>DANA / GoPay / OVO</b><br>0812 3456 7890 a.n. Gufron Prameswari<br><button class="btn" data-cp="081234567890">Salin nomor</button></div>
+   <div class="gift"><b>Alamat pengiriman hadiah</b><br>Jalan Selabintana KM 3,5, Selawi, Warnasari, Sukabumi, Jawa Barat<br><button class="btn" data-cp="Jalan Selabintana KM 3,5, Selawi, Warnasari, Sukabumi, Jawa Barat">Salin alamat</button></div></div>
+  <svg class="fl" style="right:2%;top:7%;transform:scaleY(-1)"><use href="#fl"/></svg>
+ </section>
+ <section class="sc">
+  <div class="wine f"><div class="date">Ucapan &amp; Doa</div>
+   <label>Nama<input id="wn" maxlength="40" placeholder="Nama Anda"></label><label>Ucapan &amp; doa<textarea id="wm" maxlength="300" placeholder="Tulis ucapan dan doa..."></textarea></label>
+   <button class="btn" id="ws">Kirim Ucapan</button><p id="wc" style="font-size:2.8cqw;margin-top:3cqw"></p><div class="wl" id="wl"></div></div>
+  <svg class="fl" style="left:2%;top:7%;transform:scaleY(-1)"><use href="#fl"/></svg>
+ </section>
+ <section class="sc" data-i="6">
+  <div class="end1">Merupakan sebuah kehormatan dan kebahagiaan bagi kami, apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan do’a restu kepada kami.<br><br>Wassalamu’alaikum Warahmatullahi Wabarakatuh<br><br>Terima kasih atas kehadiran, doa, dan restu Bapak/Ibu/Saudara/i.</div>
+  <div class="end2"><div class="script" style="font-size:6cqw">Kami yang berbahagia,</div><div class="script" style="margin-top:2cqw">Habibah &amp; Gufron</div></div>
+  <div class="ph couple" data-k="couple"></div>
+ </section>
+
+ </div>
+ <div class="credit" id="cr"></div>
+ <div class="top"><button id="cfg" title="Pengaturan">⚙</button><button id="mus" title="Musik">♪</button></div>
+ <div class="panel" id="pnl">
+  <b>Pengaturan</b>
+  <label>Ganti lagu (mp3/audio)<input type="file" id="song" accept="audio/*"></label>
+  <label>Foto: ketuk kotak foto mana saja untuk mengganti. Di halaman Our Moments bisa tambah banyak foto.</label>
+  <label><button class="btn" id="synth" style="margin:0">Pakai gamelan bawaan</button></label>
+ </div>
+ <div class="hint2" id="h2">gulir ke bawah ⌄</div>
+ <input type="file" id="pick" accept="image/*" hidden multiple>
+</main>
+
+<script>
+// ===== PENGATURAN =====
+// Isi URL foto di sini bila ingin foto bawaan (kosong = tampil kotak "+ foto").
+const PHOTOS={cover:'',bride:'foto/habibah.jpg',groom:'foto/gufron.jpg',couple:'foto/kami.jpg',gallery:['foto/1.jpg','foto/2.jpg','foto/3.jpg','foto/4.jpg']};
+const WEDDING='2027-01-12T08:00:00+07:00'; // tanggal & jam akad (untuk hitung mundur)
+const WA='';  // nomor WhatsApp penerima RSVP, contoh '6281234567890' (kosong = hanya tercatat di layar)
+const SONG_URL='';        // isi URL file lagu Jawa (mp3) bila ada; kosong = gamelan bawaan
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const sc=$$('.sc'),N=sc.length;let cur=0,timer;
+// bunga mawar di lantai
+const fl=$('.floor');
+for(let i=0;i<46;i++){const r=document.createElement('div');r.className='rose';const s=5+Math.random()*7;r.style.cssText=`width:${s}cqw;height:${s}cqw;left:${Math.random()*96}%;bottom:${4+Math.random()*60}%;filter:brightness(${.6+Math.random()*.5})`;fl.appendChild(r);
+ if(i%2){const l=document.createElement('div');l.className='leaf';l.style.cssText=`left:${Math.random()*96}%;bottom:${Math.random()*58}%;transform:rotate(${Math.random()*180}deg)`;fl.appendChild(l)}}
+$('#cr').textContent='Habibah & Gufron';
+for(let i=0;i<16;i++){const q=document.createElement('i');q.className='pet';q.style.cssText=`left:${Math.random()*100}%;--dx:${(Math.random()-.5)*30}cqw;animation-duration:${9+Math.random()*9}s;animation-delay:-${Math.random()*14}s;transform:scale(${.7+Math.random()*.8})`;$('#app').appendChild(q)}
+const S=$('#sc');let opened=false,auto=false,at,hold=0,tk=0;
+const ab=()=>{};
+const sched=ms=>{clearTimeout(at);if(auto&&opened&&!hold)at=setTimeout(step,ms)};
+function step(){const h=S.clientHeight,i=Math.round(S.scrollTop/h);if(i>=sc.length-1){auto=false;ab();return}
+ sc[i+1].scrollIntoView({behavior:'smooth'});sched(sc[i+1].querySelector('input,textarea,.gift')?12000:6500)}
+['touchstart','wheel','pointerdown','keydown'].forEach(ev=>S.addEventListener(ev,()=>sched(9000),{passive:true}));
+S.addEventListener('focusin',e=>{if(e.target.matches('input,textarea,select')){hold=1;clearTimeout(at)}});
+S.addEventListener('focusout',()=>{hold=0;sched(7000)});
+function upd(){tk=0;const h=S.clientHeight,mid=S.scrollTop+h/2;sc.forEach(x=>{const t=x.offsetTop,bt=t+x.offsetHeight,e=mid<t?t-mid:mid>bt?bt-mid:0,o=Math.max(-1,Math.min(1,e/(h/2)));x.style.setProperty('--o',o.toFixed(3));x.style.setProperty('--d',Math.abs(o).toFixed(3))});
+ $('#app').style.setProperty('--p',(S.scrollTop/Math.max(1,S.scrollHeight-h)).toFixed(3))}
+S.addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(upd)},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{root:S,threshold:.12});
+sc.forEach(x=>io.observe(x));upd();
+function openEnv(){if(opened)return;opened=true;$('#env').classList.add('open');$('#hint').style.display='none';startMusic();
+ setTimeout(()=>{S.classList.add('free');sc[1].scrollIntoView({behavior:'smooth'});$('#h2').classList.add('show');sched(6500)},3000)}
+$('#env').onclick=openEnv;$('#hint').onclick=openEnv;
+S.addEventListener('scroll',()=>{if(S.scrollTop>S.clientHeight*1.2)$('#h2').classList.remove('show')},{passive:true});
+// ===== FOTO =====
+let target=null;const pick=$('#pick');
+function setPh(el,url){if(!url)return;let i=el.querySelector('.im');if(!i){i=document.createElement('i');i.className='im';el.appendChild(i)}
+ i.style.backgroundImage=`url("${url}")`;i.style.setProperty('--kx',(Math.random()*8-4)+'%');i.style.setProperty('--ky',(Math.random()*8-4)+'%');i.style.animationDelay=-Math.random()*8+'s';el.classList.add('has');if(el.dataset.k){const t=new Image();t.onload=()=>{el.style.aspectRatio=t.naturalWidth+'/'+t.naturalHeight};t.src=url}}
+function lay(){const g=$('#gal'),it=[...g.children],n=it.length,R=Math.max(34,20/Math.tan(Math.PI/Math.max(n,3))*1.12);
+ it.forEach((d,i)=>d.style.transform=`rotateY(${i*360/n}deg) translateZ(${R}cqw)`);g.style.setProperty('--R',R+'cqw')}
+function addSlot(url){const d=document.createElement('div');d.className='ph';setPh(d,url);$('#gal').appendChild(d);lay();return d}
+$$('.ph[data-k]').forEach(el=>setPh(el,PHOTOS[el.dataset.k]));
+PHOTOS.gallery.forEach(u=>addSlot(u));lay();
+document.addEventListener('click',e=>{const p=e.target.closest('.ph:not(.has)');if(p){target=p;pick.multiple=false;pick.click()}});
+function shrink(file){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const m=900,k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.85))};im.onerror=()=>res(r.result);im.src=r.result};r.readAsDataURL(file)})}
+pick.onchange=async()=>{const fs=[...pick.files];for(const f of fs){const u=await shrink(f);if(target){setPh(target,u);target=null}else{const empty=$$('#gal .ph:not(.has)')[0];setPh(empty||addSlot(),u)}}pick.value=''};
+
+// ===== MUSIK: gamelan slendro bawaan atau file sendiri =====
+let ac,playing=false,tick=0,iv,audio;
+const D=[0,1,2,3,4];const hz=(d,o)=>293.66*Math.pow(2,(d+5*o)/5);
+// balungan lancaran (angka slendro 1-2-3-5-6 -> 0..4), oktaf
+const BAL=[[2,0],[1,0],[2,0],[4,0],  [2,0],[1,0],[2,0],[4,0],  [4,0],[3,0],[2,0],[1,0],  [2,0],[1,0],[2,0],[4,0],
+           [2,0],[1,0],[2,0],[4,0],  [3,0],[2,0],[1,0],[0,0],  [4,-1],[0,0],[1,0],[2,0],  [3,0],[2,0],[1,0],[0,0]];
+function bell(f,t,len,vol,ratio=2.76){const g=ac.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+len);g.connect(ac.destination);
+ [[f,1],[f*ratio,.28],[f*5.4,.1]].forEach(([fr,a])=>{const o=ac.createOscillator();o.type='sine';o.frequency.value=fr;const h=ac.createGain();h.gain.value=a;o.connect(h);h.connect(g);o.start(t);o.stop(t+len+.05)})}
+function musicStep(){const t=ac.currentTime+.05,i=tick%BAL.length,[d,o]=BAL[i];
+ bell(hz(d,o-1),t,1.6,.22);                       // saron
+ if(i%2===0)bell(hz(d,o),t+.25,1.1,.12,3.1);      // peking/bonang pengisi
+ bell(hz(BAL[(i+1)%BAL.length][0],o),t+.28,.7,.08);
+ if(i%4===3)bell(hz(1,-2),t,2.6,.2,1.5);          // kenong
+ if(i%16===15)bell(hz(0,-3),t,5,.3,1.2);          // gong
+ tick++}
+function startSynth(){if(audio){audio.pause()}try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();clearInterval(iv);iv=setInterval(musicStep,520);playing=true}catch(e){}$('#mus').style.opacity=1}
+function stopAll(){clearInterval(iv);if(audio)audio.pause();playing=false;$('#mus').style.opacity=.45}
+function useFile(src){clearInterval(iv);audio=audio||new Audio();audio.src=src;audio.loop=true;audio.play().then(()=>{playing=true;$('#mus').style.opacity=1}).catch(()=>startSynth())}
+function startMusic(){if(playing)return;SONG_URL?useFile(SONG_URL):startSynth()}
+$('#mus').onclick=()=>{if(playing)stopAll();else if(audio&&audio.src){audio.play();playing=true;$('#mus').style.opacity=1}else startSynth()};
+$('#cfg').onclick=()=>$('#pnl').classList.toggle('on');
+$('#song').onchange=e=>{const f=e.target.files[0];if(f)useFile(URL.createObjectURL(f))};
+$('#synth').onclick=()=>{if(audio){audio.pause();audio.src=''}playing=false;startSynth()};
+$('#mus').style.opacity=.45;
+setInterval(()=>$('#mus').textContent=playing?'⏸':'▶',400);
+const ry=v=>S.style.setProperty('--ry',Math.max(-14,Math.min(14,v))+'deg');
+S.addEventListener('pointermove',e=>{const r=S.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*28)});
+addEventListener('deviceorientation',e=>{if(e.gamma!=null)ry(e.gamma*.5)});
+function cd(){let d=new Date(WEDDING)-Date.now();const z=d<=0;if(z)d=0;const v=[d/864e5,d/36e5%24,d/6e4%60,d/1e3%60];
+ $$('#cd b').forEach((b,i)=>b.textContent=String(Math.floor(v[i])).padStart(2,'0'));$('#cdm').textContent=z?'Hari bahagia telah tiba. Terima kasih atas doa dan restunya.':'menuju hari bahagia kami'}
+cd();setInterval(cd,1000);
+$('#rs').onclick=()=>{const n=$('#rn').value.trim();if(!n){$('#rm').textContent='Isi nama dulu ya.';return}
+ const t=`Konfirmasi kehadiran\nNama: ${n}\nKehadiran: ${$('#ra').value}\nJumlah tamu: ${$('#rj').value}`;
+ $('#rm').textContent='Terima kasih, konfirmasi Anda sudah dicatat.';if(WA)open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')};
+$$('[data-cp]').forEach(b=>b.onclick=()=>{try{navigator.clipboard.writeText(b.dataset.cp).then(()=>b.textContent='Tersalin ✓')}catch(e){}});
+// Ucapan & doa tersimpan di Google Sheets lewat Apps Script (WISH_SHEET). WISH_API (Firebase) opsional, biarkan kosong.
+const WISH_SHEET='https://script.google.com/macros/s/AKfycby8fuF3Yts2gvl7EyPm_mVE1l4f_G8oIhjFmYs3V8DTVbIEBBPJkBYf1xY1DgZvL7CAOQ/exec';  // alamat Web App Google Apps Script (lihat apps-script.gs), contoh 'https://script.google.com/macros/s/XXXX/exec'
+const WISH_API='';
+let W=[];try{W=JSON.parse(localStorage.getItem('w')||'[]').map(x=>Array.isArray(x)?{n:x[0],m:x[1],t:0}:x)}catch(e){}
+const fmt=t=>t?new Date(t).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}):'';
+function rw(){const l=$('#wl');l.innerHTML='';$('#wc').textContent=W.length?W.length+' ucapan & doa':'Jadilah yang pertama mengucapkan';
+ W.slice().sort((a,b)=>b.t-a.t).forEach(w=>{const d=document.createElement('div');d.className='wi';const b=document.createElement('b');b.textContent=w.n;const x=document.createElement('span');x.textContent=' · '+fmt(w.t);x.style.opacity=.6;d.append(b,x,document.createElement('br'),document.createTextNode(w.m));l.appendChild(d)})}
+async function pull(){try{if(WISH_SHEET){const d=await(await fetch(WISH_SHEET)).json();W=Array.isArray(d)?d:[];rw()}else if(WISH_API){const d=await(await fetch(WISH_API+'.json')).json();W=d?Object.values(d):[];rw()}}catch(e){}}
+$('#ws').onclick=async()=>{const n=$('#wn').value.trim(),m=$('#wm').value.trim();if(!n||!m)return;const w={n,m,t:Date.now()};
+ if(WISH_SHEET){W.push(w);try{await fetch(WISH_SHEET,{method:'POST',mode:'no-cors',body:JSON.stringify(w)});setTimeout(pull,2000)}catch(e){}}
+ else if(WISH_API){try{await fetch(WISH_API+'.json',{method:'POST',body:JSON.stringify(w)});await pull()}catch(e){W.push(w)}}else W.push(w);
+ try{localStorage.setItem('w',JSON.stringify(W))}catch(e){}$('#wm').value='';rw();$('#wl').scrollTop=0};
+rw();pull();setInterval(pull,15000);
+</script>
+</body>
+</html>
